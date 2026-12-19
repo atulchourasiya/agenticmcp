@@ -1,0 +1,22 @@
+[project]
+name = "agenticmcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Atul Chourasiya", email = "atul.chourasiya@varthana.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.3.5",
+    "mcp>=1.30.0",
+]
+
+[project.scripts]
+agenticmcp = "agenticmcp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
